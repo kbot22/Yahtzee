@@ -1,0 +1,19 @@
+cmake_minimum_required(VERSION 2.8)
+
+project(yahtzee)
+
+# Source files
+set(SOURCES
+    src/yahtzee.cpp
+)
+
+# Set the executable name and path
+set(EXECUTABLE_OUTPUT_PATH ${CMAKE_BINARY_DIR}/bin)
+
+# Create the executable
+add_executable(yahtzee ${SOURCES})
+
+# Specify the directory for compiled binaries
+set_target_properties(yahtzee PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin
+)
