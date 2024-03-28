@@ -8,8 +8,8 @@
 using namespace std;
 
 int main() {
-
-	cout << "This is my Yahtzee game" << endl;
-
+  Game yahtzeeGame;
+  yahtzeeGame.play();
+	
   return 0;
 }
