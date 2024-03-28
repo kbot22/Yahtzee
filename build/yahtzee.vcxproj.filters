@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\oharn\OneDrive - Bowling Green State University\Desktop\seProject\se3540_spring2024_a04_g11\src\yahtzee.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\oharn\OneDrive - Bowling Green State University\Desktop\seProject\se3540_spring2024_a04_g11\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{02660E99-8B9E-3C09-AFE8-71D7C3F7AE08}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

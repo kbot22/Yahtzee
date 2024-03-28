@@ -1,0 +1,3 @@
+C:/Users/oharn/OneDrive - Bowling Green State University/Desktop/seProject/se3540_spring2024_a04_g11/build/CMakeFiles/yahtzee.dir
+C:/Users/oharn/OneDrive - Bowling Green State University/Desktop/seProject/se3540_spring2024_a04_g11/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/oharn/OneDrive - Bowling Green State University/Desktop/seProject/se3540_spring2024_a04_g11/build/CMakeFiles/ZERO_CHECK.dir

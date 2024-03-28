@@ -1,0 +1,10 @@
+^C:\USERS\OHARN\ONEDRIVE - BOWLING GREEN STATE UNIVERSITY\DESKTOP\SEPROJECT\SE3540_SPRING2024_A04_G11\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/oharn/OneDrive - Bowling Green State University/Desktop/seProject/se3540_spring2024_a04_g11" "-BC:/Users/oharn/OneDrive - Bowling Green State University/Desktop/seProject/se3540_spring2024_a04_g11/build" --check-stamp-file "C:/Users/oharn/OneDrive - Bowling Green State University/Desktop/seProject/se3540_spring2024_a04_g11/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
