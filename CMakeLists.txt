@@ -6,6 +6,7 @@ project(yahtzee)
 set(SOURCES
     src/yahtzee.cpp
     src/dice.cpp
+    src/dice.h
 )
 
 # Set the executable name and path
