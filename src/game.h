@@ -4,9 +4,7 @@
 using namespace std;
 
 class Game {
-    public: 
-        string player1;
-        string player2;
+    public:
         void play();
         Game();
 
