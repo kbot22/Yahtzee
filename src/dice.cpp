@@ -1,3 +1,3 @@
 #include "dice.h"
 
-using namespace.std;
+using namespace std;
