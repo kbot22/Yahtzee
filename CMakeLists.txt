@@ -5,6 +5,8 @@ project(yahtzee)
 # Source files
 set(SOURCES
     src/yahtzee.cpp
+    src/game.cpp
+    src/game.h
     src/dice.cpp
     src/dice.h
 )
