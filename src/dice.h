@@ -13,4 +13,4 @@ public:
     void rerollDice();
     int* getDiceValues();
 };
-#endif
+#endif  
