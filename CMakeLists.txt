@@ -10,6 +10,7 @@ set(SOURCES
     src/dice.cpp
     src/dice.h
     src/scorecard.cpp
+    src/scorecard.h
 )
 
 # Set the executable name and path
