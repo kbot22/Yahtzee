@@ -9,7 +9,22 @@ void scoreCard::updateScore(std::string type, int playerNum, int points){
     scores[(std::to_string(playerNum)) + type] = points;
 }
 
-int scoreCard::calculateScore(int playerNum){
+int scoreCard::calculateScore(int diceArr[], std::string type, int playernum){
+    int typeInt = -1;
+
+    for(int i = 0; i < 13; i++){
+        if(type == possibleScores[i])
+        typeInt = i;
+    }
+
+    switch (typeInt)
+    {
+    default: return -1; // not implemented
+        break;
+    }
+}
+
+int scoreCard::getScore(int playerNum){
     int sum = 0;
     for(int i = 0; i < 13; i++){
         std::string key = std::to_string(playerNum) + possibleScores[i];
@@ -19,10 +34,4 @@ int scoreCard::calculateScore(int playerNum){
         }
     }
     return sum;
-}
-
-void scoreCard::printScore()
-{
-    // not yet implemented. Do we really need this in the scoreCard class?
-    // it can be simply implemented from the game class which manly focuses on outputting.
 }

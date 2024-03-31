@@ -15,8 +15,8 @@ class scoreCard{
     // define functions specified in class diagram
     public:
     void updateScore(std::string type, int playernum, int points);
-    int calculateScore(int playerNum);
-    void printScore();
+    int calculateScore(int diceArr[], std::string type, int playernum);
+    int getScore(int playerNum);
 
 
 };
