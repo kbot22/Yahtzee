@@ -1,3 +1,5 @@
+#include "scorecard.h"
+#include "dice.h"
 #ifndef GAME_H
 #define GAME_H
 
@@ -9,6 +11,8 @@ class Game {
         Game();
 
     private:
+        scoreCard scorecard;
+        Dice dice;
 };
 
 #endif
