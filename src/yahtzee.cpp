@@ -12,12 +12,6 @@ int main() {
   yahtzeeGame.play();
 	
 
-  // test code for scoreCard class
-  scoreCard score;
-  
-  int testArray[] = {1,2,3,4,5};
-
-  cout << score.calculateScore(testArray, "lgStraight", 1) << endl;
 
   return 0;
 }

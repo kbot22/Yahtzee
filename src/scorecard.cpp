@@ -25,26 +25,85 @@ int scoreCard::calculateScore(int diceArr[], std::string type, int playerNum){
 
     int points = 0;
     int diceCount = 0;
-    bool lgStraightValid = true;
-    std::vector<int> sortedDice;
+    std::vector<int> diceVec;
+    std::vector<int> counter(7, 0);
 
     for(int i = 0; i < 5; i++){
-        sortedDice.push_back(diceArr[i]);
+        diceVec.push_back(diceArr[i]);
     }
-    sort(sortedDice.begin() , sortedDice.end());
+    sort(diceVec.begin() , diceVec.end());
 
     
 
     switch (typeInt){
     
-        //score large straight
+
+    // score 3 of a kind
+    case 6:
+    
+    for(int i = 0; i < 5; i++){
+        counter[diceVec[i]]++;
+    }
+
+    for(int i = 0; i < 7; i++){
+        if(counter[i] > 2){
+            for(int i = 0; i < 5; i++){
+                points += diceVec[i];
+            }
+        }
+    }
+    break;
+
+
+    // score 4 of a kind
+    case 7: 
+
+    for(int i = 0; i < 5; i++){
+        counter[diceVec[i]]++;
+    }
+
+    for(int i = 0; i < 7; i++){
+        if(counter[i] > 3){
+            for(int i = 0; i < 5; i++){
+                points += diceVec[i];
+            }
+        }
+    }
+    break;
+
+
+    // score full house
+    case 8:
+    if(diceVec[0] == diceVec[1] && 
+    diceVec[1] == diceVec[2] && 
+    diceVec[3] == diceVec[4] || 
+    diceVec[0] == diceVec[1] && 
+    diceVec[2] == diceVec[3] && 
+    diceVec[3] == diceVec[4]){
+        points = 25;
+    }
+
+    // score small straight
+    case 9: 
+    for (int i = 0; i < 3; ++i) {
+        if (diceVec[i] == diceVec[i + 1] - 1 &&
+            diceVec[i + 1] == diceVec[i + 2] - 1 &&
+            diceVec[i + 2] == diceVec[i + 3] - 1) {
+                points = 30;
+            }
+    }
+
+    break;
+
+
+    // score large straight
     case 10: 
     
     for (int i = 0; i < 2; ++i) {
-    if (sortedDice[i] == sortedDice[i + 1] - 1 &&
-        sortedDice[i + 1] == sortedDice[i + 2] - 1 &&
-        sortedDice[i + 2] == sortedDice[i + 3] - 1 &&
-        sortedDice[i + 3] == sortedDice[i + 4] - 1) 
+    if (diceVec[i] == diceVec[i + 1] - 1 &&
+        diceVec[i + 1] == diceVec[i + 2] - 1 &&
+        diceVec[i + 2] == diceVec[i + 3] - 1 &&
+        diceVec[i + 3] == diceVec[i + 4] - 1) 
         {points = 40;}
     }
 
@@ -94,11 +153,11 @@ int scoreCard::getScore(int playerNum){
             sum += scores[key];
         }
     }
-    // add bonus
+    // add bonus if needed
     if(sum >= 63)
     sum += 35;
     
-    //find sum of points from lower section
+    // find sum of points from lower section
     for(int i = 5; i < 13; i++){
         std::string key = std::to_string(playerNum) + possibleScores[i];
 
