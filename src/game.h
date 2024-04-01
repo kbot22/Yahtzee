@@ -8,6 +8,7 @@ using namespace std;
 class Game {
     public:
         void play();
+        int pointsToScore(int playerNum);
         Game();
 
     private:

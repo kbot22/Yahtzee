@@ -11,7 +11,5 @@ int main() {
   Game yahtzeeGame;
   yahtzeeGame.play();
 	
-
-
   return 0;
 }
