@@ -17,6 +17,7 @@ class scoreCard{
     void updateScore(std::string type, int playernum, int points);
     int calculateScore(int diceArr[], std::string type, int playerNum);
     int getScore(int playerNum);
+    int scoresFilled(int playerNum);
 
 
 };

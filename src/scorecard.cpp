@@ -182,3 +182,16 @@ int scoreCard::getScore(int playerNum){
 
     return sum;
 }
+
+int scoreCard::scoresFilled(int playerNum){
+    int count = 0;
+
+    for(int i = 0; i < 5; i++){
+        std::string key = std::to_string(playerNum) + possibleScores[i];
+
+        if(scores.find(key) != scores.end()){
+            count++;
+        }
+    }
+    return count;
+}
