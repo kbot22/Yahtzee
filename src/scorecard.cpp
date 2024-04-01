@@ -186,7 +186,7 @@ int scoreCard::getScore(int playerNum){
 int scoreCard::scoresFilled(int playerNum){
     int count = 0;
 
-    for(int i = 0; i < 5; i++){
+    for(int i = 0; i < 13; i++){
         std::string key = std::to_string(playerNum) + possibleScores[i];
 
         if(scores.find(key) != scores.end()){
