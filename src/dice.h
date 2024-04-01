@@ -7,7 +7,6 @@ private:
     int diceValues[5];
 
 public:
-    Dice();
     void rollDice();
     void displayDice();
     void rerollDice();

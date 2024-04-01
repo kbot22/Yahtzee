@@ -6,6 +6,8 @@
 
 using namespace std;
 
+
+
 void Dice::rollDice(){
     for( int i = 0; i < 5; ++i){
         diceValues[i] = rand() % 6 + 1;
@@ -49,3 +51,8 @@ void Dice::rerollDice(){
 
     }
 }
+
+int* Dice::getDiceValues(){
+    return diceValues;
+}
+
