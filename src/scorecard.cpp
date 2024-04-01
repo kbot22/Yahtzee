@@ -18,10 +18,24 @@ void scoreCard::updateScore(std::string type, int playerNum, int points){
 int scoreCard::calculateScore(int diceArr[], std::string type, int playerNum){
     int typeInt = -1;
 
+    //check if player has already scored this type
+
+    if(type != "yahtzee"){
+        if(scores.find(to_string(playerNum)+type) != scores.end()){
+            return typeInt; // -1 means type has already been chosen 
+        }
+    }
+    
+    // find integer value of score type in array
     for(int i = 0; i < 13; i++){
         if(type == possibleScores[i])
         typeInt = i;
     }
+
+    if(typeInt == -1){
+        return -2; // not a valid choice
+    }
+
 
     int points = 0;
     int diceCount = 0;
