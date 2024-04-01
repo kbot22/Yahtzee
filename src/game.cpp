@@ -13,7 +13,7 @@ void Game::play () {
 
     cout << "Playing Yahtzee!\n";
 
-    while (scorecard.scoresFilled(2) == 13 && scorecard.scoresFilled(1) == 13){
+    while (scorecard.scoresFilled(2) != 13 && scorecard.scoresFilled(1) != 13){
         cout << "Player 1 is up!\n";
         dice.rollDice();
         dice.displayDice();
