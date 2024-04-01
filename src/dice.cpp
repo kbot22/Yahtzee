@@ -4,7 +4,7 @@
 #include <cstdlib>
 #include <string>
 #include <ctime>
-
+#include <sstream>
 using namespace std;
 
 Dice::Dice() {
@@ -27,49 +27,40 @@ void Dice::displayDice(){
 }
 
 void Dice::rerollDice() {
-    int roll = 0;
     int totalRerolls = 0;
 
-    while (roll < 2 && totalRerolls < 2) {
+    while (totalRerolls < 2) {
         char choice;
         cout << "Do you want to reroll any dice? (Y/N): ";
         cin >> choice;
 
         if (choice == 'Y' || choice == 'y') {
-            cout << "Enter the dice you want to reroll (separated by spaces): ";
+            cout << "Enter the dice you want to reroll (separate by spaces): ";
             int position;
+            string diceInput;
             cin.ignore(); 
-            while (cin >> position) {
+            getline(cin, diceInput);
+            istringstream iss(diceInput);
+            bool rerolled = false; // checks to see if a dice has been rerolled
+            while (iss >> position) {
                 if (position >= 1 && position <= 5) {
                     diceValues[position - 1] = rand() % 6 + 1;
-                    totalRerolls++;
-                } else {
-                    cout << "Please enter a position between 1 and 5." << endl;
-                    continue;
+                    rerolled = true; // is true if a dice has been rerolled
                 }
+            }
 
+            if (rerolled) {
+                totalRerolls++; // increments if a dice has been rerolled
                 displayDice();
-
-                if (totalRerolls < 2) {
-                    cout << "Do you want to reroll another dice? (Y/N): ";
-                    cin >> choice;
-                    if (choice == 'N' || choice == 'n')
-                        break;
-                    cout << "Enter the dice you want to reroll (separated by spaces): ";
-                    cin.ignore();
-                } else {
-                    cout << "You have reached the maximum number of rerolls." << endl;
-                    break;
-                }
             }
         } else if (choice == 'N' || choice == 'n') {
             break;
-        } else {
-            cout << "Please enter Y/y or N/n." << endl;
-            continue;
         }
 
-        roll++;
+        if (totalRerolls >= 2) {
+            cout << "You have reached the maximum number of rerolls." << endl;
+            break;
+        }
     }
 }
 
