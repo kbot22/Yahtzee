@@ -19,13 +19,14 @@ void Game::play () {
         dice.displayDice();
         dice.rerollDice();
         player1 = pointsToScore(1);
+        cout << "Player 1 score is now " << player1 << endl;
 
         cout << "Player 2 is up!\n";
-
         dice.rollDice();
         dice.displayDice();
         dice.rerollDice();
         player2 = pointsToScore(2);
+        cout << "Player 2 score is now " << player2 << endl;
     }
 
     if(scorecard.getScore(1) > scorecard.getScore(2)) {
