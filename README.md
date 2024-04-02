@@ -19,9 +19,9 @@ getDiceValues functions. The rollDice function rolls the dice at the start of a 
 shows the dice that was rolled. The reRollDice function allows the user to reroll dice if they want to.
 GetDiceValues function gets the dice values this is how the other classes get the values.
 
-The game class uses all the functions in the other classes to make the game work. It also has a pointstoscore function where it will print out all the scores available and then the user will enter what score they want.
+The game class uses all the functions in the other classes to make the game work. It also has a pointstoscore function where it will print out all the scores available and then the user will enter what score they want. The play function organizes how the game works. 
 
-The scorecard class calculates all the possible scores. 
+For the scorecard class, the updatescore function takes the scoring type, player num, and number of points and puts it in the map. The calculateScore function calculates the players score, it uses the dice array and scoring type and player num. The getScore, gets the players score. The scoresFilled function gives you the number of spots in the scorescard that are filled. It returns the number of scores the player has.
 
 ## Add your files
 
