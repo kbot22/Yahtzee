@@ -7,9 +7,7 @@ using namespace std;
 Game::Game() {}
 
 void Game::play () {
-    int player1 = 0;
-    int player2 = 0;
-    string ChoiceOfPoints;
+    char choice;
 
     cout << "Playing Yahtzee!\n";
 
@@ -18,15 +16,21 @@ void Game::play () {
         dice.rollDice();
         dice.displayDice();
         dice.rerollDice();
-        player1 = pointsToScore(1);
-        cout << "Player 1 score is now " << player1 << endl;
+        cout << "Player 1 scored " << pointsToScore(1) << endl;
 
         cout << "Player 2 is up!\n";
         dice.rollDice();
         dice.displayDice();
         dice.rerollDice();
-        player2 = pointsToScore(2);
-        cout << "Player 2 score is now " << player2 << endl;
+        cout << "Player 2 scored " << pointsToScore(2) << endl;
+
+        cout << "Would you like to see the full scoreboard? (Type 'y' if yes)\n";
+        cin >> choice;
+
+        if (choice == 'y'){
+            cout << "Player 1 score is " << scorecard.getScore(1) << endl;
+            cout << "Player 2 score is " << scorecard.getScore(2) << endl;
+        }
     }
 
     if(scorecard.getScore(1) > scorecard.getScore(2)) {
