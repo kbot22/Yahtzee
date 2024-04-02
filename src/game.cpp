@@ -7,7 +7,6 @@ using namespace std;
 Game::Game() {}
 
 void Game::play () {
-    char choice;
     int player1 = 0;
     int player2 = 0;
 
@@ -21,7 +20,7 @@ void Game::play () {
         dice.rerollDice();
         // Calculates player 1's dice rolls
         player1 += pointsToScore(1);
-        cout << "Player 1 scored " << pointsToScore(1) << endl;
+        cout << "Player 1 scored " << player1 << endl;
 
         // Rolls player 2's dice
         cout << "Player 2 is up!\n";
@@ -30,17 +29,7 @@ void Game::play () {
         dice.rerollDice();
         // Calculated player 2's dice rolls
         player2 += pointsToScore(2);
-        cout << "Player 2 scored " << pointsToScore(2) << endl;
-
-        // Asks if player would like to see scoreboard
-        cout << "Would you like to see the full scoreboard? (Type 'y' if yes)\n";
-        cin >> choice;
-
-        // Shows scoreboard if yes
-        if (choice == 'y'){
-            cout << "Player 1 score is " << player1 << endl;
-            cout << "Player 2 score is " << player2 << endl;
-        }
+        cout << "Player 2 scored " << player2 << endl;
     }
 
     // Lets player know who wins the game
