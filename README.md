@@ -8,7 +8,20 @@ This is an implementation of the game yahtzee.
 It allows you to score using multiples of any number, full house, straights, and of course, the infamous yahtzee.
 When you run the code the game will start with player 1, the dice will roll and display the dice values. It will ask
 the user of they want to reroll any dice. If the user enters "y" the game will ask what dice they want to reroll.
-Then the game will ask the user if they want to reroll the dice again.
+Then the game will ask the user if they want to reroll the dice again. if the user enters "n" the game will then ask
+the user what score they want. Then after the players turn it will display the score. After player 1s turn players 2
+turn will start. Once player 2 turn is done. The game will continue until a player wins the game.
+
+Source Code:
+
+There are 3 classes dice, game, and scorecard. The dice classs has dice, rollDice, displayDice, rerollDice, and
+getDiceValues functions. The rollDice function rolls the dice at the start of a players turn. The displayDice
+shows the dice that was rolled. The reRollDice function allows the user to reroll dice if they want to.
+GetDiceValues function gets the dice values this is how the other classes get the values.
+
+The game class uses all the functions in the other classes to make the game work. It also has a pointstoscore function where it will print out all the scores available and then the user will enter what score they want.
+
+The scorecard class calculates all the possible scores. 
 
 ## Add your files
 
