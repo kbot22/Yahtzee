@@ -6,6 +6,9 @@
 
 This is an implementation of the game yahtzee. 
 It allows you to score using multiples of any number, full house, straights, and of course, the infamous yahtzee.
+When you run the code the game will start with player 1, the dice will roll and display the dice values. It will ask
+the user of they want to reroll any dice. If the user enters "y" the game will ask what dice they want to reroll.
+Then the game will ask the user if they want to reroll the dice again.
 
 ## Add your files
 

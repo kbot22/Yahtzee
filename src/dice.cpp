@@ -35,7 +35,7 @@ void Dice::rerollDice() {
         cin >> choice;
 
         if (choice == 'Y' || choice == 'y') {
-            cout << "Enter the dice you want to reroll (separate by spaces): ";
+            cout << "Enter the dice position you want to reroll (separate by spaces): ";
             int position;
             string diceInput;
             cin.ignore(); 
