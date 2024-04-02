@@ -140,7 +140,9 @@ int scoreCard::calculateScore(int diceArr[], std::string type, int playerNum){
     break;
 
     // score chance
-    case 12: for(int i = 0; 1< 5; i++){
+    case 12: 
+    
+    for(int i = 0; i < 5; i++){
     points += diceArr[i];
     }
 
