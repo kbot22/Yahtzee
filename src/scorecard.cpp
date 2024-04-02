@@ -13,6 +13,10 @@ using namespace std;
 // See possibleScores array in scorecard.h for that
 void scoreCard::updateScore(std::string type, int playerNum, int points){
     scores[(std::to_string(playerNum)) + type] = points;
+
+    if(points == 100){
+      scores[(std::to_string(playerNum)) + type] += points;  
+    }
 }
 
 int scoreCard::calculateScore(int diceArr[], std::string type, int playerNum){
