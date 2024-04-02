@@ -101,6 +101,7 @@ int scoreCard::calculateScore(int diceArr[], std::string type, int playerNum){
         points = 25;
     }
 
+    break;
     // score small straight
     case 9: 
     for (int i = 0; i < 3; ++i) {
