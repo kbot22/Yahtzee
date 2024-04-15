@@ -23,6 +23,26 @@ The game class uses all the functions in the other classes to make the game work
 
 For the scorecard class, the updatescore function takes the scoring type, player num, and number of points and puts it in the map. The calculateScore function calculates the players score, it uses the dice array and scoring type and player num. The getScore, gets the players score. The scoresFilled function gives you the number of spots in the scorescard that are filled. It returns the number of scores the player has.
 
+## Building
+
+The build tools that we used is Cmake and make to build our project and run it. 
+
+## Testing 
+
+We used catch2 library to create our test cases to ensure our code works properly. We integrated catch2 with cmake for convience which allows everything to run smoothly.
+
+## Statement of Contributions
+
+- Nicholas Laviano: Created the game.h and game.cpp and also helped made part of the yahtzee.cpp file. Made part of the README.md file and helped with creating test cases
+
+- Kaleb LuceWireman: Created the scorecard.h and scorecard.cpp and also made part of the yahtzee.cpp file. Made the Cmake file and the CI/CD .yml file. Added the catch2.hpp file.
+
+- Owen Harnishfeger: Created the dice.h and dice.cpp and also helped made part of the yahtzee.cpp file. Made part of the README.md file and made the test cases.
+
+## Integration
+
+
+
 ## Add your files
 
 - [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
