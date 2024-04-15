@@ -23,52 +23,70 @@ TEST_CASE("Test twos scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("twos", 1, 10);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test threes scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("threes", 1, 15);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("yahtzee", 1, 50);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test fullHouse scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("fullHouse", 1, 25);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test chance scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("chance", 1, 30);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test 40AK scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("4OAK", 1, 29);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test 30AK scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("3OAK", 1, 27);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test 1gStraight scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("lgStraight", 1, 40);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
 
 TEST_CASE("Test smStraight scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("smStraight", 1, 30);
+    REQUIRE(scorecard.scoresFilled(1) == 1);
+
 }
