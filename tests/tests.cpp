@@ -90,3 +90,15 @@ TEST_CASE("Test smStraight scored in scoresFilled", "[scoreCard]") {
     REQUIRE(scorecard.scoresFilled(1) == 1);
 
 }
+
+TEST_CASE("Test 3OAK calculateScore", "[scoreCard]") {
+    scoreCard scorecard;
+    int diceArr[5] = {2, 2, 2, 3, 1};
+    REQUIRE(scorecard.calculateScore(diceArr, "3OAK", 1) == 10);
+}
+
+TEST_CASE("Test 4OAK calculateScore", "[scoreCard]") {
+    scoreCard scorecard;
+    int diceArr[5] = {4, 4, 4, 4, 2};
+    REQUIRE(scorecard.calculateScore(diceArr, "4OAK", 1) == 18);
+}
