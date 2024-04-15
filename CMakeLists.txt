@@ -40,6 +40,12 @@ enable_testing()
 # Add a test executable
 add_executable(tests
     tests/tests.cpp
+    src/game.cpp
+    src/game.h
+    src/dice.cpp
+    src/dice.h
+    src/scorecard.cpp
+    src/scorecard.h
     # Add your test files here
 )
 
