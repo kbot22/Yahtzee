@@ -12,3 +12,9 @@ TEST_CASE("rollDice() creates valid dice values", "[Dice]") {
         REQUIRE(values[i] <= 6);
     }
 }
+
+TEST_CASE("Test scoresFilled function", "[scoreCard]") {
+    scoreCard scorecard;
+    scorecard.updateScore("ones", 1, 5);
+}
+
