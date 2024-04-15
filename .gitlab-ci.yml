@@ -1,7 +1,7 @@
-image: yiakaus/alpine-bash
+image: gcc
 
 before_script:
-     - apk update && apk add make cmake
+     - apt update && apt -y install make cmake
 
 build:
   stage: build
@@ -11,7 +11,6 @@ build:
     - cmake ./
     - make
     
-
 # run tests
 test:
   stage: test
