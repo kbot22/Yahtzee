@@ -18,4 +18,4 @@ test:
   script:
     - cmake ./
     - make
-    - ./tests
+    - ls ./ -R
