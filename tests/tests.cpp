@@ -13,8 +13,14 @@ TEST_CASE("rollDice() creates valid dice values", "[Dice]") {
     }
 }
 
-TEST_CASE("Test scoresFilled function", "[scoreCard]") {
+TEST_CASE("Test ones scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("ones", 1, 5);
 }
 
+TEST_CASE("Test twos scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("twos", 1, 10);
+}
