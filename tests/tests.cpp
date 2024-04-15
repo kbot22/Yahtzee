@@ -70,23 +70,23 @@ TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
 TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
-    scorecard.updateScore("threes", 1, 50);
+    scorecard.updateScore("4OAK", 1, 29);
 }
 
 TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
-    scorecard.updateScore("threes", 1, 50);
+    scorecard.updateScore("3OAK", 1, 27);
 }
 
 TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
-    scorecard.updateScore("threes", 1, 50);
+    scorecard.updateScore("lgStraight", 1, 40);
 }
 
 TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
-    scorecard.updateScore("threes", 1, 50);
+    scorecard.updateScore("smStraight", 1, 30);
 }
