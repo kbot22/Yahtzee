@@ -24,3 +24,15 @@ TEST_CASE("Test twos scored in scoresFilled", "[scoreCard]") {
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("twos", 1, 10);
 }
+
+TEST_CASE("Test threes scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 15);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
