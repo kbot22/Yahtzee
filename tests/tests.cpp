@@ -16,7 +16,7 @@ TEST_CASE("rollDice() creates valid dice values", "[Dice]") {
 TEST_CASE("Test ones scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
-    scorecard.updateScore("ones", 1, 5);
+    scorecard.updateScore("aces", 1, 5);
 }
 
 TEST_CASE("Test twos scored in scoresFilled", "[scoreCard]") {
@@ -29,6 +29,60 @@ TEST_CASE("Test threes scored in scoresFilled", "[scoreCard]") {
     scoreCard scorecard;
     REQUIRE(scorecard.scoresFilled(1) == 0);
     scorecard.updateScore("threes", 1, 15);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
+}
+
+TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
+    scoreCard scorecard;
+    REQUIRE(scorecard.scoresFilled(1) == 0);
+    scorecard.updateScore("threes", 1, 50);
 }
 
 TEST_CASE("Test yahtzee scored in scoresFilled", "[scoreCard]") {
