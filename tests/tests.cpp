@@ -102,3 +102,15 @@ TEST_CASE("Test 4OAK calculateScore", "[scoreCard]") {
     int diceArr[5] = {4, 4, 4, 4, 2};
     REQUIRE(scorecard.calculateScore(diceArr, "4OAK", 1) == 18);
 }
+
+TEST_CASE("Test yahtzee calculateScore", "[scoreCard]") {
+    scoreCard scorecard;
+    int diceArr[5] = {1, 1, 1, 1, 1};
+    REQUIRE(scorecard.calculateScore(diceArr, "yahtzee", 1) == 50);
+}
+
+TEST_CASE("Test smStraight calculateScore", "[scoreCard]") {
+    scoreCard scorecard;
+    int diceArr[5] = {1, 2, 3, 4, 4};
+    REQUIRE(scorecard.calculateScore(diceArr, "smStraight", 1) == 30);
+}
