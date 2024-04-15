@@ -35,6 +35,8 @@ build:
 test:
   stage: test
   script:
+    - cmake ./
+    - make
     - cd /bin
     - ./tests
 
