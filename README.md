@@ -41,7 +41,7 @@ We used catch2 library to create our test cases to ensure our code works properl
 
 ## Integration
 
-
+For CI/CD we utilized Cmake to create a generic make file to be run on the docker image. We then made the docker image compile and run the tests.cpp file to ensure that the test cases work on each commit.
 
 ## Add your files
 
