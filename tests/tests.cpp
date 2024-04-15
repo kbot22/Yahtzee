@@ -3,3 +3,12 @@
 #include "../src/scorecard.h"
 #include "../src/game.h"
 
+TEST_CASE("rollDice() creates valid dice values", "[Dice]") {
+    Dice dice;
+    dice.rollDice();
+    int* values = dice.getDiceValues();
+    for (int i = 0; i < 5; ++i) {
+        REQUIRE(values[i] >= 1);
+        REQUIRE(values[i] <= 6);
+    }
+}
