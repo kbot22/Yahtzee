@@ -1,4 +1,4 @@
-# SE3540_Spring2024_A04_G11 
+# Yahtzee Class Project 
 
 
 
@@ -29,7 +29,7 @@ The build tools that we used is Cmake and make to build our project and run it.
 
 ## Testing 
 
-We used catch2 library to create our test cases to ensure our code works properly. We integrated catch2 with cmake for convience which allows everything to run smoothly.
+We used the catch2 library to create our test cases to ensure our code works properly. We integrated catch2 with cmake for convience which allows everything to run smoothly.
 
 ## Statement of Contributions
 
@@ -43,14 +43,3 @@ We used catch2 library to create our test cases to ensure our code works properl
 
 For CI/CD we utilized Cmake to create a generic make file to be run on the docker image. We then made the docker image compile and run the tests.cpp file to ensure that the test cases work on each commit.
 
-## Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin https://gitlab.com/cs30602/se3540_spring2024_a04_g11.git
-git branch -M main
-git push -uf origin main
-```
